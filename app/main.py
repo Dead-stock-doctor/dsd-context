@@ -21,6 +21,7 @@ from sqlalchemy import select
 from dsd_common import clock
 from dsd_common.clock import OPEN_HOUR
 from dsd_common.log import get_logger
+from dsd_common.metrics import instrument
 from dsd_common.redis_client import close_redis, init_redis
 from dsd_contracts import DayContext
 from dsd_contracts import api as A
@@ -133,6 +134,7 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(title=SERVICE, description="Real weather, local events and paydays per sim day", lifespan=lifespan)
+instrument(app)
 
 
 @app.get("/health")
