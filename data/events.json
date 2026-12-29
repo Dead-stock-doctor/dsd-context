@@ -1,0 +1,7 @@
+[
+  {"date": "01-01", "event": "festival", "name": "New Year's Day"},
+  {"date": "01-26", "event": "festival", "name": "Republic Day"},
+  {"date": "08-15", "event": "festival", "name": "Independence Day"},
+  {"date": "10-02", "event": "festival", "name": "Gandhi Jayanti"},
+  {"date": "12-25", "event": "festival", "name": "Christmas"}
+]
