@@ -3,6 +3,14 @@
 
 Part of Dead Stock Doctor: the whole system, its docs and how to run it are in [dead-stock-doctor/dsd-platform](https://github.com/dead-stock-doctor/dsd-platform).
 
+**In short:**
+
+- Live context for pricing: real weather, local events and paydays (`live` profile).
+- domain-mcp reads it when `CONTEXT_SOURCE=live`; otherwise the simulator's own context is used.
+- Refreshes on a timer and stores the latest facts, which domain-mcp reads.
+- Optional: the demo runs fully without it.
+- Owner: team-data.
+
 - **Owner:** Dev Tank (A), team `@dead-stock-doctor/team-data`
 - **Port:** 8003
 - **Image:** `ghcr.io/dead-stock-doctor/dsd-context:<git sha>` (and `:main`)
